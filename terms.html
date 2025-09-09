@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - Sveiro.xyz Premium Social Entertainment Hub</title>
+    <link rel='shortcut icon' type='image/x-icon' href='favicon.ico' />
+    <meta name="description" content="Sveiro.xyz terms and conditions outlining rules, obligations, and responsibilities for using the platform.">
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Theme CSS (Same as disclaimer/privacy) -->
+    <style>
+        :root {
+            --deep-purple: #1A1528;       /* Deep Purple */
+            --violet: #6C4BD2;            /* Violet */
+            --electric-pink: #FF2E93;     /* Electric Pink */
+            --cyber-teal: #00E6CC;        /* Cyber Teal */
+            --soft-lavender: #D9C5F4;     /* Soft Lavender */
+            --light-ghost: #F8F7FC;       /* Light Ghost */
+            --dark-midnight: #0F0B1C;     /* Dark Midnight */
+            --gradient-primary: linear-gradient(135deg, var(--violet) 0%, var(--deep-purple) 100%);
+            --gradient-secondary: linear-gradient(135deg, var(--electric-pink) 0%, var(--cyber-teal) 100%);
+            --gradient-dark: linear-gradient(135deg, #0F0B1C 0%, #1E1635 100%);
+            --shadow-purple: 0 6px 24px rgba(108, 75, 210, 0.3);
+            --shadow-pink: 0 6px 24px rgba(255, 46, 147, 0.3);
+            --shadow-dark: 0 12px 36px rgba(0, 0, 0, 0.6);
+            --border-radius: 14px;
+            --border-radius-lg: 20px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--soft-lavender);
+            background-color: var(--dark-midnight);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1.2rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Age Disclaimer */
+        .age-notice {
+            background: var(--gradient-secondary);
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            font-weight: 600;
+            font-size: 14px;
+            position: relative;
+            z-index: 1001;
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 30px;
+            left: 0;
+            width: 100%;
+            padding: 15px 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            background: rgba(26, 21, 40, 0.85);
+            backdrop-filter: blur(12px);
+        }
+
+        header.scrolled {
+            top: 0;
+            background-color: rgba(26, 21, 40, 0.95);
+            padding: 15px 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--cyber-teal);
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+        }
+
+        .logo-img {
+            width: 46px;
+            height: 46px;
+            margin-right: 14px;
+            background: var(--gradient-primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-img::before {
+            content: '';
+            position: absolute;
+            width: 22px;
+            height: 22px;
+            background: var(--violet);
+            border-radius: 50%;
+            top: 6px;
+            left: 6px;
+            opacity: 0.8;
+        }
+
+        .logo-img::after {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background: var(--electric-pink);
+            border-radius: 50%;
+            bottom: 6px;
+            right: 6px;
+            opacity: 0.8;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 36px;
+        }
+
+        .nav-link {
+            color: var(--soft-lavender);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+
+        .nav-link:hover {
+            color: var(--cyber-teal);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-secondary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--soft-lavender);
+            font-size: 1.6rem;
+            cursor: pointer;
+            z-index: 1002;
+        }
+
+        /* Page content */
+        .page-content {
+            padding: 150px 0 80px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 5px;
+            background: var(--gradient-secondary);
+            border-radius: 3px;
+        }
+
+        /* Content cards */
+        .content-card {
+            background-color: var(--deep-purple);
+            border-radius: var(--border-radius-lg);
+            padding: 2.5rem 2rem;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-dark);
+            transition: all 0.3s ease;
+            height: auto;
+            position: relative;
+            border: 1px solid rgba(108, 75, 210, 0.1);
+        }
+
+        .content-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-secondary);
+        }
+
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-purple);
+        }
+
+        .content-card h3 {
+            color: var(--cyber-teal);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary {
+            background: var(--gradient-secondary);
+            color: white;
+            box-shadow: var(--shadow-pink);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(255, 46, 147, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--cyber-teal);
+            border: 2px solid var(--cyber-teal);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(0, 230, 204, 0.1);
+            transform: translateY(-3px);
+        }
+
+        /* List styling */
+        ul {
+            padding-left: 1.2rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mb-4 {
+            margin-bottom: 1.5rem;
+        }
+
+        .mt-3 {
+            margin-top: 1rem;
+        }
+
+        .small {
+            font-size: 0.875rem;
+        }
+
+        .mx-auto {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--deep-purple);
+            color: var(--soft-lavender);
+            padding: 70px 0 36px;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.04"><defs><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="10" y2="10" stroke="%236C4BD2" stroke-width="0.5" /></pattern></defs><rect width="100" height="100" fill="url(%23lines)" /></svg>') repeat;
+            z-index: 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-column h3 {
+            font-size: 1.25rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            color: var(--cyber-teal);
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 3px;
+            background: var(--gradient-secondary);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--light-ghost);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--cyber-teal);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--soft-lavender);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--gradient-secondary);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .legal-notice {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+            font-size: 0.9rem;
+            text-align: center;
+            color: var(--soft-lavender);
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--soft-lavender);
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .responsible-entertainment {
+            margin-top: 2rem;
+        }
+
+        .responsible-entertainment h5 {
+            margin-bottom: 1rem;
+            color: var(--light-ghost);
+            text-align: center;
+        }
+
+        .responsible-logos {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .responsible-logos img {
+            max-height: 30px;
+            border-radius: 5px;
+        }
+
+        /* Disclaimer specific styles */
+        .disclaimer-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .disclaimer-section h3 {
+            color: var(--electric-pink);
+            border-bottom: 2px solid var(--violet);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .disclaimer-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .disclaimer-list li {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .disclaimer-list li:before {
+            content: '•';
+            color: var(--cyber-teal);
+            font-weight: bold;
+            position: absolute;
+            left: 1rem;
+        }
+
+        .highlight-box {
+            background: rgba(108, 75, 210, 0.15);
+            border-left: 4px solid var(--electric-pink);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            margin: 1.5rem 0;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 968px) {
+            .nav-menu {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .age-notice {
+                font-size: 0.7rem;
+                padding: 8px 0;
+            }
+            
+            header {
+                top: 30px;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .content-card {
+                padding: 1.5rem;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-column h3::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                left: -100%;
+                flex-direction: column;
+                background-color: var(--deep-purple);
+                width: 100%;
+                height: 100vh;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+                padding: 100px 0 30px;
+                gap: 0;
+                z-index: 1000;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 15px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .header-container {
+                flex-direction: row;
+                justify-content: space-between;
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .page-content {
+                 padding: 140px 0 80px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Age Disclaimer -->
+    <div class="age-notice">
+        <div class="container">
+            <p>SVEIRO.XYZ IS A SOCIAL ENTERTAINMENT PLATFORM - YOU MUST BE 18+ TO ACCESS OUR CONTENT</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-img">
+                    <i class="fas fa-stars"></i>
+                </div>
+                SVEIRO.XYZ
+            </a>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="play.html" class="nav-link">Discover Now</a></li>
+                <li><a href="disclaimer.html" class="nav-link">Disclaimer</a></li>
+                <li><a href="terms.html" class="nav-link active">Terms</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Terms Page Content -->
+    <div class="page-content">
+        <div class="container">
+            <h2 class="section-title">Terms & Conditions</h2>
+            
+            <div class="content-card">
+                <h3>Agreement to Terms</h3>
+                <p>By accessing or using Sveiro.xyz, you agree to be bound by these Terms & Conditions. If you do not agree, please discontinue the use of our platform.</p>
+            </div>
+
+            <div class="content-card">
+                <div class="disclaimer-section">
+                    <h3>Eligibility</h3>
+                    <p>Access to Sveiro.xyz is strictly limited to individuals aged 18 and above. By using this website, you confirm you meet this age requirement.</p>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3>Use of the Platform</h3>
+                    <p>You agree to use the platform in compliance with all applicable laws and regulations. You must not:</p>
+                    <ul class="disclaimer-list">
+                        <li>Engage in unlawful, abusive, or harmful activities</li>
+                        <li>Disrupt the security, accessibility, or performance of the website</li>
+                        <li>Attempt to hack, reverse engineer, or copy the platform</li>
+                        <li>Use automated tools to access or collect data from the website</li>
+                    </ul>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3>Intellectual Property Rights</h3>
+                    <p>All content, trademarks, logos, and designs on Sveiro.xyz are owned by or licensed to us. You may not use any materials without written consent.</p>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3>Termination</h3>
+                    <p>We reserve the right to suspend or terminate your access to Sveiro.xyz at our discretion, without notice, for violations of these terms or any applicable law.</p>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3>Third-Party Links</h3>
+                    <p>Our platform may contain links to third-party websites. We are not responsible for the content, accuracy, or practices of any third-party sites.</p>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3>Limitation of Liability</h3>
+                    <p>Sveiro.xyz and its affiliates are not liable for any damages resulting from the use or inability to use our platform, including but not limited to data loss or technical issues.</p>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3>Indemnification</h3>
+                    <p>You agree to indemnify and hold harmless Sveiro.xyz, its affiliates, and employees from any claims, damages, or expenses arising from your use of the platform.</p>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3>Changes to Terms</h3>
+                    <p>We may update these Terms & Conditions at any time. The revised version will be posted here with a new “last updated” date.</p>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3>Governing Law</h3>
+                    <p>These Terms & Conditions shall be governed by the laws of the jurisdiction in which Sveiro.xyz operates.</p>
+                </div>
+
+                <div class="text-center mt-3">
+                    <p class="small">Last updated: January 2025</p>
+                    <p>If you have any questions about these Terms, please contact us at: <strong>legal@sveiro.xyz</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Responsible Entertainment Section -->
+<div class="responsible-entertainment">
+                <h5>We Support Responsible Entertainment</h5>
+                <div class="responsible-logos">
+                   <a href="#" target="_blank" aria-label="Entertain responsibly">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%2312192C' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%2300E0FF'>Entertain Responsibly</text></svg>" alt="Entertain responsibly">
+                    </a>
+                    <a href="#" target="_blank" aria-label="18+ only">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%2312192C' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%2300E0FF'>18+ Only</text></svg>" alt="18+ only">
+                    </a>
+                    <a href="#" target="_blank" aria-label="Take breaks">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%2312192C' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%2300E0FF'>Take Breaks</text></svg>" alt="Take breaks">
+                    </a>
+                </div>
+            </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Sveiro.xyz</h3>
+                    <p>Elevating digital entertainment through innovative experiences and a vibrant community of enthusiasts.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="play.html">Discover Now</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#experiences">Experiences</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="#">Responsible Entertainment</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li>Email: support@sveiro.xyz</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="legal-notice">
+                <p>Entertainment Notice: Sveiro.xyz is intended for users 18 years and older. All content is provided for entertainment purposes only with no financial elements involved.</p>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sveiro.xyz Premium Entertainment Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            const ageNotice = document.querySelector('.age-notice');
+            const ageNoticeHeight = ageNotice.offsetHeight;
+            
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+                header.style.top = '0';
+            } else {
+                header.classList.remove('scrolled');
+                header.style.top = ageNoticeHeight + 'px';
+            }
+        });
+
+        // Set initial header position based on age notice height
+        document.addEventListener('DOMContentLoaded', function() {
+            const header = document.querySelector('header');
+            const ageNotice = document.querySelector('.age-notice');
+            if (ageNotice) {
+                header.style.top = ageNotice.offsetHeight + 'px';
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+
+        // Close mobile menu when clicking on a link
+        const navLinks = document.querySelectorAll('.nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+    </script>
+</body>
+</html>
